@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Routini</string>
+
+    <!-- Aufgaben (Reihenfolge steht in data/Tasks.kt) -->
+    <string name="task_wecker">Wecker ausstellen</string>
+    <string name="task_rollo">Rollo nach oben</string>
+    <string name="task_kleidung">Kleidung heraussuchen</string>
+    <string name="task_klo">Auf’s Klo gehen</string>
+    <string name="task_gesicht_waschen">Gesicht waschen</string>
+    <string name="task_haende_waschen">Hände waschen</string>
+    <string name="task_koerper_waschen">Körper waschen (Achseln, Scheide)</string>
+    <string name="task_tisch_decken">Frühstückstisch decken (Gläser, Besteck, Teller)</string>
+    <string name="task_essen_auf_tisch">Essen auf den Tisch stellen</string>
+    <string name="task_fruehstuecken">Frühstücken</string>
+    <string name="task_brotdose">Brotdose einpacken</string>
+    <string name="task_wasserflasche">Wasserflasche einpacken</string>
+    <string name="task_angebotsplan">Angebotsplan markieren und einpacken</string>
+    <string name="task_zaehne_putzen">Zähne putzen</string>
+    <string name="task_haende_gesicht_waschen">Hände und Gesicht waschen</string>
+    <string name="task_schuhe">Schuhe anziehen</string>
+    <string name="task_jacke">Jacke anziehen</string>
+
+    <!-- Routinen (Definition in data/Routines.kt) -->
+    <string name="routine_schultag">Schultag</string>
+    <string name="done_text_schultag">Du bist startklar für die Schule.</string>
+
+    <!-- Oberfläche -->
+    <string name="greeting">Guten Morgen, %1$s!</string>
+    <string name="progress_text" tools:ignore="PluralsCandidate">%1$d von %2$d erledigt</string>
+    <string name="routine_switcher">Routine wählen</string>
+    <string name="restart">Neu starten</string>
+    <string name="restart_dialog_title">Neu starten?</string>
+    <string name="restart_dialog_text">Alle Häkchen von „%1$s“ werden entfernt.</string>
+    <string name="restart_confirm">Ja, neu starten</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="done_title">Fertig!</string>
+    <string name="done_title_name">Fertig, %1$s!</string>
+    <string name="done_back_to_list">Zur Liste</string>
+    <string name="settings">Einstellungen</string>
+    <string name="name_dialog_title">Wer benutzt Routini?</string>
+    <string name="name_label">Name</string>
+    <string name="name_dialog_hint">Wird oben in der Begrüßung und beim Abschluss angezeigt. Leer lassen für keinen Namen.</string>
+    <string name="save">Speichern</string>
+</resources>

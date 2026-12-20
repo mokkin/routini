@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wecker-Piktogramm aus der Checkliste, in die sichere Zone des Adaptive Icons eingerückt. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_task_wecker"
+    android:inset="29%" />
